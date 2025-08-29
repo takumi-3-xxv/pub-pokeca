@@ -1,0 +1,1 @@
+<img src="{{ asset('images/top_icon3.png') }}" alt="site-icon" title="{{ config('app.name') }}" {{ $attributes }}>
